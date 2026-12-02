@@ -20,9 +20,15 @@ npx skills add gangbo/ai-media-kit-pro -g
 npx skills add gangbo/ai-media-kit-pro
 ```
 
-## Usage
+## First use
 
-Attach an image and ask your agent, “Upscale this image by 2× and show me the price first.” Images are priced per image and videos by duration. The agent shows the price before you pay. Processing starts after payment confirmation.
+Attach an image or video to your message, or paste a publicly accessible link to the file. Name the skill and tell your agent what you want it to do. Try one of these prompts:
+
+- **Upscale a photo:** “Use `ai-media-kit-pro` to double the dimensions of this photo. Show me the price first and wait for my confirmation.”
+- **Transcribe a video:** “Use `ai-media-kit-pro` to turn the speech in this video into subtitles. Give me a quote first.”
+- **Separate vocals from background audio:** “Use `ai-media-kit-pro` to separate the voices from the background audio in this video. Send me download links for both tracks.”
+
+The agent shows you the price per image or a quote based on video duration. Once you confirm and pay through Alipay, processing begins. The agent returns links to the results when they are ready.
 
 Payment requires an agent that can run the Alipay buyer CLI and load the accompanying payment skills. See [SKILL.md](SKILL.md) for the requirements.
 
