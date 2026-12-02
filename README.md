@@ -1,31 +1,31 @@
-# AI 音视频图片智能处理
+# AI Media Processing Toolkit
 
-**简体中文** · [English](README.en.md)
+**English** · [简体中文](README.zh-CN.md)
 
-在 AI 助手中增强图片和视频、擦除图片水印和视频字幕、将语音转成字幕、识别画面文字、给人脸打码、按语义切分视频，或分离视频中的人声与背景音。
+Use your AI agent to enhance images and videos, remove image watermarks or video subtitles, transcribe speech into subtitles, read on-screen text, blur faces, split videos by topic, or separate voices from background audio in a video.
 
-## 安装
+## Installation
 
-选择一种安装范围，运行对应命令，再按提示选择你的 AI 助手。
+Choose one of the following commands. When prompted, select the AI agent you want to use.
 
-**全局安装**适合希望在这台电脑上的多个项目中使用此 Skill 的用户。在任意目录运行：
+**Install globally** to use the skill across projects on this computer. Run from any directory:
 
 ```sh
 npx skills add gangbo/ai-media-kit-pro -g
 ```
 
-**安装到当前项目**适合只在一个项目中使用此 Skill 的用户。在该项目的根目录运行：
+**Install in the current project** to use the skill in a single project. Run from the project's root directory:
 
 ```sh
 npx skills add gangbo/ai-media-kit-pro
 ```
 
-## 使用
+## Usage
 
-在助手中附上一张图片，说「把这张图片放大两倍，先告诉我费用」。图片按张、视频按时长计费。助手会先展示本次金额，确认付款后开始处理。
+Attach an image and ask your agent, “Upscale this image by 2× and show me the price first.” Images are priced per image and videos by duration. The agent shows the price before you pay. Processing starts after payment confirmation.
 
-付款需要助手能运行支付宝买家组件并加载配套支付技能。具体要求见 [SKILL.md](SKILL.md)。
+Payment requires an agent that can run the Alipay buyer CLI and load the accompanying payment skills. See [SKILL.md](SKILL.md) for the requirements.
 
-## 更新
+## Updates
 
-运行 `npx skills check` 检查更新，运行 `npx skills update ai-media-kit-pro` 更新此技能。[查看发行记录](https://github.com/gangbo/ai-media-kit-pro/releases)
+Run `npx skills check` to check for updates and `npx skills update ai-media-kit-pro` to update this skill. [View releases](https://github.com/gangbo/ai-media-kit-pro/releases)
