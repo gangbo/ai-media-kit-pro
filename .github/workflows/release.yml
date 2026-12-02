@@ -58,7 +58,7 @@ jobs:
           trap 'rm -f "$CLAWHUB_CONFIG_PATH"' EXIT
           bundle="$RUNNER_TEMP/ai-media-kit-pro"
           mkdir "$bundle"
-          cp -R SKILL.md README.md reference "$bundle/"
+          cp -R SKILL.md README.md README.en.md reference "$bundle/"
           npx --yes clawhub@0.27.0 skill publish "$bundle" \
             --slug ai-media-kit-pro --owner gangbo --name 'AI 音视频图片智能处理' \
             --version "$VERSION" --tags latest,audio,enhance,image,subtitle,video,watermark \
