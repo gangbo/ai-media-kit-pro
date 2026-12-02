@@ -1,6 +1,6 @@
 ---
 name: ai-media-kit-pro
-version: "1.0.4"
+version: "1.0.5"
 display_name: AI 音视频图片智能处理
 display_name_en: AI Media Processing Toolkit
 description: "音视频与图片的 AI 智能处理工具包：字幕擦除、视频画质增强、语音转字幕(ASR)、视频 OCR、人脸打码、语义切片、人声背景音分离、图像画质增强、图像擦除去水印，共 9 个能力。按次计费、按能力与素材时长/张数动态定价，通过支付宝扫码付款。"
@@ -40,7 +40,7 @@ metadata:
 
 ## 调用前
 
-说明素材会上传对象存储并交由火山引擎处理，不承诺固定时间删除。
+调用前告知用户：素材会上传至对象存储，并交由云端媒体处理服务处理。上传的素材按存储生命周期规则清理。
 
 支付依赖支付宝官方买家组件 `alipay-bot`（来自 `@alipay/agent-payment`），以及官方 `alipay-payment-skill` 和 `alipay-authenticate-wallet`。调用前确认 CLI 可用、客户端能够加载这两个 Skill；执行支付时遵循 `alipay-payment-skill`，仅在支付流程明确返回需要开通或授权钱包时，才切换到 `alipay-authenticate-wallet`，不要主动用钱包检查拦截支付，不凭工具名称猜测付款协议。
 
@@ -68,7 +68,7 @@ Content-Type: application/json
 {"request_id":"原请求ID","ext":"png"}
 ```
 
-`ext` 使用真实文件扩展名（视频用 mp4/mov 等，图片用 png/jpg 等，音频用 mp3/wav 等）。返回 `put_url`、`tos_url` 和 `headers`；用 PUT 上传原素材，带上返回的全部 headers（包括 `x-tos-forbid-overwrite: true`）。上传后使用 `tos_url`。上传链接有效期不是文件删除期限。
+`ext` 使用真实文件扩展名（视频用 mp4/mov 等，图片用 png/jpg 等，音频用 mp3/wav 等）。返回 `put_url`、`tos_url` 和 `headers`；用 PUT 上传原素材，带上返回的全部 headers（包括 `x-tos-forbid-overwrite: true`）。上传后使用 `tos_url`。请在签发后 1 小时内使用 `put_url` 上传，具体截止时间见 `expires_at`。
 
 ## 提交与支付
 
@@ -107,7 +107,7 @@ X-Request-Token: <原访问令牌>
 
 需要等待时每 5–10 秒查询一次：
 
-- `completed`：展示结果 `result_url` 及可用 `outputs`，提供下载链接并提醒及时保存，链接有时效。异步能力如字幕、切片、分离可能返回多个文件（如人声/背景音两路、多个片段），逐一列出。
+- `completed`：展示结果 `result_url` 及可用 `outputs`，提醒用户在结果生成后 24 小时内下载保存，重新查询不会延长下载期限。异步能力如字幕、切片、分离可能返回多个文件（如人声/背景音两路、多个片段），逐一列出。
 - `submitted/queued/running/processing`：继续等待。
 - `failed/canceled/cancelled`：查看 `order_status`；仅 `refunded` 可告知退款完成。
 - `refund_pending/refund_processing`：退款尚未完成，可继续查询。
