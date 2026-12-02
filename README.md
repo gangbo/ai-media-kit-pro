@@ -22,11 +22,11 @@ npx skills add gangbo/ai-media-kit-pro
 
 ## First use
 
-Attach an image or video to your message, or paste a publicly accessible link to the file. Name the skill and tell your agent what you want it to do. Try one of these prompts:
+Attach an image or video to your message, or paste a publicly accessible link to the file. Use the short name `amk` in your request and say what you want to do.
 
-- **Upscale a photo:** “Use `ai-media-kit-pro` to double the dimensions of this photo. Show me the price first and wait for my confirmation.”
-- **Transcribe a video:** “Use `ai-media-kit-pro` to turn the speech in this video into subtitles. Give me a quote first.”
-- **Separate vocals from background audio:** “Use `ai-media-kit-pro` to separate the voices from the background audio in this video. Send me download links for both tracks.”
+- **Upscale a photo:** “Use amk to double the dimensions of this photo. Show me the price first and wait for my confirmation.”
+- **Transcribe a video:** “Use amk to turn the speech in this video into subtitles. Give me a quote first.”
+- **Separate vocals from background audio:** “Use amk to separate the voices from the background audio in this video. Send me download links for both tracks.”
 
 The agent shows you the price per image or a quote based on video duration. Once you confirm and pay through Alipay, processing begins. The agent returns links to the results when they are ready.
 

@@ -1,11 +1,11 @@
 ---
 name: ai-media-kit-pro
-version: "1.0.6"
+version: "1.0.7"
 display_name: AI 音视频图片智能处理
 display_name_en: AI Media Processing Toolkit
-description: "音视频与图片的 AI 智能处理工具包：字幕擦除、视频画质增强、语音转字幕(ASR)、视频 OCR、人脸打码、语义切片、人声背景音分离、图像画质增强、图像擦除去水印，共 9 个能力。按次计费、按能力与素材时长/张数动态定价，通过支付宝扫码付款。"
-description_zh: "音视频与图片的 AI 智能处理工具包：字幕擦除、视频画质增强、语音转字幕(ASR)、视频 OCR、人脸打码、语义切片、人声背景音分离、图像画质增强、图像擦除去水印，共 9 个能力。按次计费、按素材规格动态定价，支付宝扫码即用。"
-description_en: "AI toolkit for audio, video and image processing: subtitle erasure, video quality enhancement, ASR subtitles, video OCR, face blurring, semantic segmentation, vocal separation, image enhancement and watermark erasure — 9 capabilities with per-use dynamic pricing via Alipay."
+description: "AI Media Kit Pro（简称 AMK）。用户说「用 amk」并要求处理音视频或图片时，使用此 Skill。支持字幕擦除、视频画质增强、语音转字幕(ASR)、视频 OCR、人脸打码、语义切片、人声背景音分离、图像画质增强、图像擦除去水印，共 9 个能力。按次计费、按能力与素材时长/张数动态定价，通过支付宝扫码付款。"
+description_zh: "AI Media Kit Pro（简称 AMK）。用户说「用 amk」并要求处理音视频或图片时，使用此 Skill。支持字幕擦除、视频画质增强、语音转字幕(ASR)、视频 OCR、人脸打码、语义切片、人声背景音分离、图像画质增强、图像擦除去水印，共 9 个能力。按次计费、按素材规格动态定价，支付宝扫码即用。"
+description_en: "AI Media Kit Pro (AMK). Use this skill when someone asks to use amk to process audio, video, or images. Supports subtitle erasure, video quality enhancement, ASR subtitles, video OCR, face blurring, semantic segmentation, vocal separation, image enhancement and watermark erasure — 9 capabilities with per-use dynamic pricing via Alipay."
 permissions:
   - shell
 metadata:
